@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Ivory Sweep",
+    "slug": "ivory-sweep",
+    "genre": "utility",
+    "seed": 421943277,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "batch_renamer",
+        "name": "Batch Renamer",
+        "desc": "Normalize file names with an optional prefix"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "watch_poll",
+        "name": "Snapshot Poller",
+        "desc": "Compare directory state between ticks"
+      },
+      "style": {
+        "slot": "style",
+        "id": "mono",
+        "name": "Monospace",
+        "desc": "Everything in a typewriter face",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "pad": "14px",
+          "radius": "4px",
+          "weight": "500"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "cobalt_ops",
+        "name": "Cobalt Ops",
+        "desc": "Blue on deep navy",
+        "extra": {
+          "accent": "#60A5FA",
+          "bg": "#0B1120",
+          "danger": "#FB923C",
+          "text": "#E0ECFF"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -20,
+      "name_max": 29,
+      "notes_limit": 6,
+      "poll_ticks": 4,
+      "tone_shift": 1
+    },
+    "description": "Ivory Sweep is a small tool built in Rust for one job: Batch Renamer. Results go through Snapshot Poller, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "b2b0d2549379ec99329841f171861fe21defba8f857105238b046e9820119e90",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
